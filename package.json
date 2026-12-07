@@ -33,7 +33,7 @@
     "jsdoc": "^4.0.4",
     "ts-node": "^10.9.2",
     "typescript": "^5.8.2",
-    "typescript-eslint": "^8.26.0"
+    "typescript-eslint": "^8.75.0"
   },
   "dependencies": {
     "redis": "^4.7.0"
